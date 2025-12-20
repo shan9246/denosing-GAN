@@ -35,24 +35,5 @@ Instead of classifying the whole image, PatchGAN evaluates image quality patch-w
 ---
 
 ## 📁 Project Structure
-Denoising-GAN/
-│
-├── dataloader.py # Dataset loading & preprocessing
-├── GAN_resnet18.py # Generator using ResNet18
-├── resnet_squeezenet.py # Generator using SqueezeNet + Fusion
-├── discriminator.py # PatchGAN discriminator
-│
-├── main.ipynb # Training and Testing Notebook
-│
-├── dataset/
-│ ├── train/
-│ │ ├── noisy/
-│ │ └── clean/
-│ └── test/
-│ ├── noisy/
-│ └── clean/
-│
-├── results/ # Generated outputs and evaluation results
-│
-└── README.md
+
 
