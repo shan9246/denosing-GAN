@@ -30,7 +30,19 @@ Both feature representations are fused to reconstruct clean denoised images.
 Instead of classifying the whole image, PatchGAN evaluates image quality patch-wise to enforce:
 - sharper details  
 - local texture consistency  
-- realistic outputs  
+- realistic outputs
+
+📂 Project Structure
+```markdown
+  ├── Data_loader.py                 # Dataset loading and preprocessing
+├── GAN noisy and denoising.py     # Script for GAN noise addition & denoising
+├── README.md                      # Project documentation
+├── discriminator_patchgan.py      # PatchGAN discriminator implementation
+├── generator_resnet18.py          # Generator based on ResNet18
+├── generators_squeezenet.py       # Generator based on SqueezeNet + fusion
+├── main_traning_testing.py        # Training + testing combined pipeline
+├── testing_code.py                # Separate testing script
+
 
 ---
 
